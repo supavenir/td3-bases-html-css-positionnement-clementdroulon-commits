@@ -1,13 +1,18 @@
 /* Styles partagés pour Web-arena (About + Blog) */
-:root{--accent:#ff6b6b;--muted:#666}
-.site-header{background:white;padding:0.5rem}
-.nav{display:flex;align-items:center;justify-content:space-between;max-width:1100px;margin:0 auto;padding:0 1rem}
+/* Utilise les variables globales de main.css */
+.site-header{background:var(--surface);padding:0.5rem;box-shadow:0 1px 0 rgba(15,23,36,0.04)}
+.nav{display:flex;align-items:center;justify-content:space-between;max-width:var(--max-width);margin:0 auto;padding:0 1rem}
 .menu{list-style:none;display:flex;gap:1rem;margin:0;padding:0}
-.menu a{color:var(--muted);padding:0.4rem 0.6rem;border-radius:4px}
-.menu a.active, .menu a:hover{color:var(--accent);background:rgba(255,107,107,0.06)}
-.about-hero{background:white;padding:2rem;border-radius:6px;margin:1rem}
+.menu a{color:var(--muted);padding:0.4rem 0.6rem;border-radius:6px;transition:color .18s ease,background .18s ease}
+.menu a.active, .menu a:hover{color:var(--brand);background:rgba(30,144,255,0.06)}
+.about-hero{background:var(--surface);padding:2rem;border-radius:var(--radius);margin:1rem}
 .team-cards{display:flex;gap:1rem;padding:1rem}
-.person{background:white;padding:1rem;border-radius:6px;flex:1;display:flex;flex-direction:column;align-items:center}
+.person{background:var(--surface);padding:1rem;border-radius:var(--radius);flex:1;display:flex;flex-direction:column;align-items:center;transition:transform .18s ease,box-shadow .18s ease}
+.person:hover{transform:translateY(-6px);box-shadow:var(--card-shadow)}
 .person img{width:120px;height:120px;object-fit:cover;border-radius:50%;background:#eee}
-button{background:var(--accent);color:white;border:none;padding:0.5rem 1rem;border-radius:6px}
-button:hover{filter:brightness(0.95)}
+button{background:var(--brand);color:white;border:none;padding:0.5rem 1rem;border-radius:8px;transition:filter .12s ease,transform .12s ease}
+button:hover{filter:brightness(0.95);transform:translateY(-2px)}
+
+/* Tags et sidebar */
+.tags{list-style:none;padding:0;display:flex;gap:.5rem}
+.tags a{display:inline-block;padding:.25rem .5rem;border-radius:6px;background:rgba(30,144,255,0.06);color:var(--brand);text-decoration:none}

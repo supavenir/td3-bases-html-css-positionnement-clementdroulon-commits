@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" role="img" aria-label="avatar placeholder">
+  <rect width="240" height="240" fill="#e6eef8" rx="20"/>
+  <g fill="#c7defa" transform="translate(40,40)">
+    <circle cx="80" cy="50" r="40" />
+    <rect x="20" y="100" width="120" height="80" rx="12" />
+  </g>
+</svg>
